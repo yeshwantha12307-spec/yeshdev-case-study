@@ -1,0 +1,183 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 880" width="1280" height="880" fill="none">
+  <defs>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#881337" />
+      <stop offset="50%" stop-color="#C81D3B" />
+      <stop offset="100%" stop-color="#D8B26E" />
+    </linearGradient>
+    <linearGradient id="goldLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D8B26E" stop-opacity="0.15" />
+      <stop offset="50%" stop-color="#D8B26E" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#C81D3B" stop-opacity="0.35" />
+    </linearGradient>
+    <pattern id="gridPattern" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="rgba(216,178,110,0.06)" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <!-- Pure Deep Obsidian Canvas -->
+  <rect width="1280" height="880" fill="#09090B" />
+  <rect width="1280" height="880" fill="url(#gridPattern)" opacity="0.65" />
+
+  <!-- Top Accent Hairline -->
+  <rect x="40" y="28" width="1200" height="2" fill="url(#accentGrad)" />
+
+  <!-- Diagram Header -->
+  <text x="48" y="64" fill="#D8B26E" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="2.2">
+    YESH.DEV · PRODUCTION ARCHITECTURE &amp; MOTION PIPELINE
+  </text>
+  <text x="48" y="96" fill="#F5F2EC" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="800">
+    Modular Split Shell + GPU-Composited 3D Kinetic Portfolio
+  </text>
+  <text x="48" y="120" fill="#A1A1AA" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">
+    React 19 · TypeScript · Vite 8 (422.58 kB entry / 133.22 kB gzip) · Tailwind CSS v4 · Motion v12 · Lenis rAF
+  </text>
+
+  <!-- Runtime Pill Badges -->
+  <g transform="translate(940, 52)">
+    <rect width="292" height="58" rx="14" fill="#121216" stroke="rgba(216,178,110,0.45)" />
+    <circle cx="24" cy="29" r="5" fill="#C81D3B" />
+    <text x="40" y="26" fill="#F5F2EC" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700">MotionConfig reducedMotion="user"</text>
+    <text x="40" y="44" fill="#A1A1AA" font-family="ui-monospace, monospace" font-size="10.5">22/22 tests · 0 tsc errors · WebP assets</text>
+  </g>
+
+  <!-- LAYER 1: EAGER ENTRY SHELL -->
+  <g transform="translate(48, 148)">
+    <rect width="1184" height="178" rx="20" fill="#121216" stroke="rgba(255,255,255,0.12)" />
+    <rect x="0" y="0" width="1184" height="3" rx="1.5" fill="url(#accentGrad)" />
+    <text x="24" y="30" fill="#D8B26E" font-family="ui-monospace, monospace" font-size="11" font-weight="700" letter-spacing="1.6">
+      LAYER 01 · CRITICAL EAGER SHELL (INSTANT LCP ENTRY CHUNK)
+    </text>
+
+    <!-- index.html -->
+    <g transform="translate(24, 48)">
+      <rect width="265" height="108" rx="14" fill="#09090B" stroke="rgba(255,255,255,0.1)" />
+      <text x="16" y="26" fill="#F5F2EC" font-family="system-ui, sans-serif" font-size="14" font-weight="700">index.html &amp; Preloads</text>
+      <text x="16" y="48" fill="#D8B26E" font-family="ui-monospace, monospace" font-size="10.5">fetchpriority="high" WebP + Logo</text>
+      <text x="16" y="68" fill="#A1A1AA" font-family="ui-monospace, monospace" font-size="10">Favicons, Apple Touch, OG/Twitter</text>
+      <text x="16" y="88" fill="#A1A1AA" font-family="ui-monospace, monospace" font-size="10">JSON-LD Schema (8 Shipped Works)</text>
+    </g>
+
+    <!-- App Root + Lenis -->
+    <g transform="translate(313, 48)">
+      <rect width="275" height="108" rx="14" fill="#09090B" stroke="rgba(200,29,59,0.45)" />
+      <text x="16" y="26" fill="#F5F2EC" font-family="system-ui, sans-serif" font-size="14" font-weight="700">App.tsx + Lenis Root</text>
+      <text x="16" y="48" fill="#C81D3B" font-family="ui-monospace, monospace" font-size="10.5">Single rAF Loop + Clean Destroy</text>
+      <text x="16" y="68" fill="#A1A1AA" font-family="ui-monospace, monospace" font-size="10">Top 2px useScroll/useSpring Line</text>
+      <text x="16" y="88" fill="#A1A1AA" font-family="ui-monospace, monospace" font-size="10">Section Scroll-Spy + Modal Lock</text>
+    </g>
+
+    <!-- Navbar + Intro -->
+    <g transform="translate(612, 48)">
+      <rect width="265" height="108" rx="14" fill="#09090B" stroke="rgba(255,255,255,0.1)" />
+      <text x="16" y="26" fill="#F5F2EC" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Navbar &amp; Intro</text>
+      <text x="16" y="48" fill="#D8B26E" font-family="ui-monospace, monospace" font-size="10.5">Liquid Glass + layoutId Pill</text>
+      <text x="16" y="68" fill="#A1A1AA" font-family="ui-monospace, monospace" font-size="10">Transparent 'Y' Emblem + Brand</text>
+      <text x="16" y="88" fill="#A1A1AA" font-family="ui-monospace, monospace" font-size="10">LaunchIntroOverlay Session Gate</text>
+    </g>
+
+    <!-- Hero + Marquee -->
+    <g transform="translate(901, 48)">
+      <rect width="259" height="108" rx="14" fill="#09090B" stroke="rgba(216,178,110,0.45)" />
+      <text x="16" y="26" fill="#F5F2EC" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Hero &amp; Portrait Stage</text>
+      <text x="16" y="48" fill="#D8B26E" font-family="ui-monospace, monospace" font-size="10.5">yeshwanth_cutout.webp (63.4 kB)</text>
+      <text x="16" y="68" fill="#A1A1AA" font-family="ui-monospace, monospace" font-size="10">3D Cursor Spring Tilt + Parallax</text>
+      <text x="16" y="88" fill="#A1A1AA" font-family="ui-monospace, monospace" font-size="10">VelocityMarquee Craft Strip</text>
+    </g>
+  </g>
+
+  <!-- Vertical Flow Connectors -->
+  <path d="M 450 326 L 450 364 M 640 326 L 640 364 M 830 326 L 830 364" stroke="url(#goldLine)" stroke-width="1.5" stroke-dasharray="4 4" />
+
+  <!-- LAYER 2: CODE-SPLIT LAZY SECTIONS -->
+  <g transform="translate(48, 364)">
+    <rect width="1184" height="296" rx="20" fill="#121216" stroke="rgba(255,255,255,0.12)" />
+    <text x="24" y="30" fill="#D8B26E" font-family="ui-monospace, monospace" font-size="11" font-weight="700" letter-spacing="1.6">
+      LAYER 02 · REACT.LAZY CHUNKS + CONTENT-VISIBILITY: AUTO SECTIONS
+    </text>
+
+    <!-- AboutSection -->
+    <g transform="translate(24, 48)">
+      <rect width="272" height="106" rx="14" fill="#09090B" stroke="rgba(255,255,255,0.1)" />
+      <text x="16" y="25" fill="#F5F2EC" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700">AboutSection (17.07 kB)</text>
+      <text x="16" y="46" fill="#D8B26E" font-family="ui-monospace, monospace" font-size="10">01 · Asymmetric Bento Grid</text>
+      <text x="16" y="65" fill="#A1A1AA" font-family="ui-monospace, monospace" font-size="10">LiveMetricCounters (08 / 100% / &lt;600ms)</text>
+      <text x="16" y="84" fill="#A1A1AA" font-family="ui-monospace, monospace" font-size="10">Transparent Cutout + CraftPillarStrip</text>
+    </g>
+
+    <!-- CinematicCommandSection -->
+    <g transform="translate(314, 48)">
+      <rect width="552" height="106" rx="14" fill="#09090B" stroke="rgba(200,29,59,0.5)" />
+      <text x="16" y="25" fill="#F5F2EC" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700">CinematicCommandSection (45.07 kB)</text>
+      <text x="16" y="46" fill="#D8B26E" font-family="ui-monospace, monospace" font-size="10">01B · 3-Ring preserve-3d Orbital Engine (16 Official SVGs + Comets + Hover Pause)</text>
+      <text x="16" y="66" fill="#C81D3B" font-family="ui-monospace, monospace" font-size="10">01C · Higgsfield 2026 Laser Dial + Scroll Arc + 6 Flip Cards (rotateY 180deg)</text>
+      <text x="16" y="86" fill="#A1A1AA" font-family="ui-monospace, monospace" font-size="10">DEC 2026 Sprint Switcher (Oasis | Royal Cafe | Terracotta) + Mobile snap-x</text>
+    </g>
+
+    <!-- WorksSection -->
+    <g transform="translate(884, 48)">
+      <rect width="276" height="106" rx="14" fill="#09090B" stroke="rgba(216,178,110,0.45)" />
+      <text x="16" y="25" fill="#F5F2EC" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700">WorksSection (12.25 kB)</text>
+      <text x="16" y="46" fill="#D8B26E" font-family="ui-monospace, monospace" font-size="10">02 · 2-Tier 3D Amphitheatre Wall</text>
+      <text x="16" y="65" fill="#A1A1AA" font-family="ui-monospace, monospace" font-size="10">Rim-Lit Silhouette + layoutId Tabs</text>
+      <text x="16" y="84" fill="#A1A1AA" font-family="ui-monospace, monospace" font-size="10">01-08 Lazy WebP + Specular Sheen</text>
+    </g>
+
+    <!-- Services + Contact + Lazy Overlays -->
+    <g transform="translate(24, 170)">
+      <rect width="368" height="104" rx="14" fill="#09090B" stroke="rgba(255,255,255,0.1)" />
+      <text x="16" y="26" fill="#F5F2EC" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700">ServicesSection (6.88 kB)</text>
+      <text x="16" y="47" fill="#D8B26E" font-family="ui-monospace, monospace" font-size="10">03 · 7-Card Bento Scope Matrix</text>
+      <text x="16" y="67" fill="#A1A1AA" font-family="ui-monospace, monospace" font-size="10">GPU clip-path + opacity Expansion</text>
+      <text x="16" y="87" fill="#A1A1AA" font-family="ui-monospace, monospace" font-size="10">Zero Layout Reflow + Custom Scoping</text>
+    </g>
+
+    <g transform="translate(408, 170)">
+      <rect width="368" height="104" rx="14" fill="#09090B" stroke="rgba(255,255,255,0.1)" />
+      <text x="16" y="26" fill="#F5F2EC" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700">ContactSection &amp; Footer (21.75 kB)</text>
+      <text x="16" y="47" fill="#D8B26E" font-family="ui-monospace, monospace" font-size="10">WhatsApp &amp; Mailto Brief Generator</text>
+      <text x="16" y="67" fill="#A1A1AA" font-family="ui-monospace, monospace" font-size="10">Spring Project/Service Pills + Copy Toast</text>
+      <text x="16" y="87" fill="#A1A1AA" font-family="ui-monospace, monospace" font-size="10">Footer Emblem + Transparent 'Y' Mark</text>
+    </g>
+
+    <g transform="translate(792, 170)">
+      <rect width="368" height="104" rx="14" fill="#09090B" stroke="rgba(200,29,59,0.4)" />
+      <text x="16" y="26" fill="#F5F2EC" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700">Lazy Modals &amp; Overlays (10.23 kB)</text>
+      <text x="16" y="47" fill="#C81D3B" font-family="ui-monospace, monospace" font-size="10">ProjectLightbox (7.39 kB)</text>
+      <text x="16" y="67" fill="#A1A1AA" font-family="ui-monospace, monospace" font-size="10">BrandHandoffOverlay (2.84 kB)</text>
+      <text x="16" y="87" fill="#A1A1AA" font-family="ui-monospace, monospace" font-size="10">Keyboard Prev/Next + Lenis Pause</text>
+    </g>
+  </g>
+
+  <!-- Vertical Flow Connectors -->
+  <path d="M 350 660 L 350 694 M 640 660 L 640 694 M 930 660 L 930 694" stroke="url(#goldLine)" stroke-width="1.5" stroke-dasharray="4 4" />
+
+  <!-- LAYER 3: DATA, UTILS & MEDIA -->
+  <g transform="translate(48, 694)">
+    <rect width="1184" height="148" rx="20" fill="#121216" stroke="rgba(255,255,255,0.12)" />
+    <text x="24" y="28" fill="#D8B26E" font-family="ui-monospace, monospace" font-size="11" font-weight="700" letter-spacing="1.6">
+      LAYER 03 · TYPED DATA STORE, ERGONOMIC UTILITIES &amp; WEBP ASSET LAYER
+    </text>
+
+    <g transform="translate(24, 44)">
+      <rect width="368" height="84" rx="14" fill="#09090B" stroke="rgba(255,255,255,0.1)" />
+      <text x="16" y="26" fill="#F5F2EC" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700">src/data/portfolio.ts</text>
+      <text x="16" y="48" fill="#A1A1AA" font-family="ui-monospace, monospace" font-size="10">PROJECTS (01-08) · SERVICES (01-07)</text>
+      <text x="16" y="67" fill="#D8B26E" font-family="ui-monospace, monospace" font-size="10">AngadiFlow -&gt; Royal Cafe -&gt; Terracotta</text>
+    </g>
+
+    <g transform="translate(408, 44)">
+      <rect width="368" height="84" rx="14" fill="#09090B" stroke="rgba(255,255,255,0.1)" />
+      <text x="16" y="26" fill="#F5F2EC" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700">src/utils/* &amp; 22 Unit Tests</text>
+      <text x="16" y="48" fill="#A1A1AA" font-family="ui-monospace, monospace" font-size="10">haptics.ts (vibrate) · sound.ts · motion.ts</text>
+      <text x="16" y="67" fill="#D8B26E" font-family="ui-monospace, monospace" font-size="10">enquiry.ts · enquiry.test.ts · motion.test.ts</text>
+    </g>
+
+    <g transform="translate(792, 44)">
+      <rect width="368" height="84" rx="14" fill="#09090B" stroke="rgba(216,178,110,0.4)" />
+      <text x="16" y="26" fill="#F5F2EC" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700">public/ Optimized Media (~613 kB)</text>
+      <text x="16" y="48" fill="#A1A1AA" font-family="ui-monospace, monospace" font-size="10">WebP 1280x800 Previews (lazy + async)</text>
+      <text x="16" y="67" fill="#D8B26E" font-family="ui-monospace, monospace" font-size="10">256px WebP Logos + Alpha 'Y' Brand Mark</text>
+    </g>
+  </g>
+</svg>
